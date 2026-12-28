@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>Brunel Éléakim Koukponou — Monteur vidéo & motion designer</title>
+<meta name="description" content="Les films de Brunel Éléakim Koukponou, monteur vidéo et motion designer indépendant. Publicité, motion design, démonstrations d’applications et documentaire.">
+<link rel="icon" href="assets/be.svg">
+<link rel="preload" as="font" href="type/Inter_700Bold.woff" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="assets/iris.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="edition.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="library" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="be" viewBox="0 0 88 49">
+<path fill="currentColor" fill-rule="evenodd" d="M8 5H31Q48 5 44 17Q43 22 37 23Q44 25 42 33Q40 44 24 44H0ZM19 14L18 20H26Q30 20 31 17T27 14ZM16 28L14.7 35H23Q28 35 29 31Q29 28 25 28ZM51 5H87L85 15H62L61 20H81L79 29H59L58 34H81L79 44H43Z"/>
+<path fill="#ff591c" d="M58 0H76L69 5H51Z"/>
+</symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.5q0-2 1.8-1L21 11q1.5 1 0 2L7.8 20.5Q6 21.5 6 19.5Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="M3 6l9 7 9-7"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="slits" viewBox="0 0 24 18"><path d="M1 17L8 1M8 17l7-16M15 17l7-16" stroke="currentColor" stroke-width="3"/></symbol></defs></svg>
+<a class="skip" href="#projets">Aller aux projets</a>
+<main>
+<section id="accueil" aria-label="Accueil">
+<div class="splash">
+<div class="light"></div>
+<header class="wrap">
+<a class="logo" aria-label="Brunel Éléakim Koukponou, accueil" href="#accueil"><svg><use href="#be"/></svg></a>
+<nav id="menu" aria-label="Navigation principale"><a href="#accueil" aria-current="page">Accueil</a><a href="#projets">Projets</a><a href="#apropos">À propos</a></nav>
+<div class="tools"><a class="contact" href="#contact"><svg><use href="#mail"/></svg>Me contacter</a><button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div>
+</header>
+<div class="scene wrap">
+<div class="intro">
+<div class="status"><i></i>Disponible en freelance</div>
+<h1 class="full-name"><span>Brunel Éléakim</span><span>Koukponou<b>.</b></span></h1>
+<p>Monteur vidéo <em>&amp;</em> Motion designer</p>
+<div class="cta"><button class="primary" data-watch="reel"><svg><use href="#play"/></svg>Voir le showreel</button><button class="hero-cv" data-watch="cv">Me découvrir <small>CV vidéo · 39 s</small></button></div>
+</div>
+<div class="display" id="display">
+<div class="swing">
+<div class="lanyard" aria-hidden="true"><div class="band"><span>BRUNEL &nbsp; ✳ &nbsp; BRUNEL &nbsp; ✳ &nbsp; BRUNEL</span></div><i></i><b></b></div>
+<div class="pivot">
+<button id="pass" type="button" aria-label="Découvrir mon univers en retournant le badge" aria-describedby="badgeBio">
+<span class="rotor">
+ <span class="pass front">
+  <span class="punch"></span>
+  <span class="print">
+   <span class="id-photo">
+    <span class="rings"></span>
+    <span class="printing"><svg><use href="#be"/></svg><i class="bars"></i></span>
+    <img src="assets/brunel.webp" width="1295" height="1521" alt="Portrait de Brunel Éléakim Koukponou" fetchpriority="high" draggable="false">
+   </span>
+   <span class="id-text"><strong><span>Brunel Éléakim</span><span>Koukponou<i>.</i></span></strong>
+    <span id="badgeBio">Je transforme vos idées en vidéos qui marquent. Découvrez mon travail.</span>
+   </span>
+  </span>
+  <span class="shine"></span>
+ </span>
+ <span class="pass back" aria-hidden="true">
+  <span class="punch"></span>
+  <span class="print">
+   <span class="artwork"><video id="iris" muted playsinline loop preload="none" poster="assets/iris.webp" src="assets/iris.mp4"></video></span>
+   <span class="printing"><svg><use href="#be"/></svg><i class="bars"></i></span>
+   <span class="legend"><strong>SHOWREEL</strong><span><small>BRUNEL KOUKPONOU</small> <small>2026</small></span></span>
+   <span class="inside"><video id="small" muted playsinline loop></video><strong id="filmName"></strong><svg><use href="#play"/></svg></span>
+  </span>
+  <span class="shine"></span>
+ </span>
+</span>
+</button>
+</div>
+</div>
+<button type="button" id="flip" aria-controls="pass" aria-label="Retourner le badge"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="1.65" stroke-linejoin="round"><path d="M3.5 4.5 9 2.8v18.4l-5.5-1.7zM15 3l5.5 1.5v15L15 21z"/><path stroke-linecap="round" stroke-dasharray="2 3" d="M12 2v20"/></g></svg><span>Découvrir mon univers</span></button>
+</div>
+</div>
+<button id="motion" aria-label="Mettre l’animation en pause" title="Mettre l’animation en pause"><svg><use href="#pause"/></svg></button>
+</div>
+<div class="rail wrap"><div class="railTitle"><svg viewBox="0 0 24 18" aria-hidden="true"><path d="M1 17L8 1M8 17l7-16M15 17l7-16" stroke="currentColor" stroke-width="3"/></svg>En sélection</div><div id="shortcuts"></div></div>
+</section>
+<section class="paper scene4" id="apropos" aria-labelledby="aboutTitle">
+ <div class="wrap sheet">
+  <div class="folio"><span><svg aria-hidden="true"><use href="#slits"/></svg> À propos</span><span>Disponible à distance <time aria-label="Heure locale"></time></span></div>
+  <div class="collage">
+   <div class="words">
+    <h2 id="aboutTitle" class="poster"><span>Derrière</span> <span>la coupe<i>.</i></span></h2>
+    <p><strong>Vous avez un produit à présenter, une expertise à partager ou une histoire à raconter&nbsp;?</strong> Je vous aide à transformer vos idées et vos rushs en vidéos claires, captivantes et adaptées à votre audience.</p>
+    <p>Je suis Brunel Éléakim Koukponou, monteur vidéo et motion designer depuis 2023. Je commence par comprendre votre message, votre public et le résultat recherché, pour construire une vidéo qui répond à votre objectif.</p>
+    <p class="about-specialties">Publicités, Reels et Shorts, montage YouTube, motion design, documentaires et habillage TV.</p>
+    <p class="about-proof"><strong>52 ventes</strong><span aria-hidden="true"> · </span><strong>38 avis positifs</strong><span aria-hidden="true"> · </span><strong>100&nbsp;% de respect des délais</strong><small>Sur ComeUp · décembre 2026</small></p>
+    <a class="inklink" href="#projets">Voir mes réalisations</a>
+   </div>
+   <div class="portrait" aria-hidden="true">
+    <div class="sun"></div><div class="cropmarks"></div>
+    <div class="cutout"><img src="assets/brunel.webp" alt="" width="1295" height="1521"><i></i></div>
+    <div class="signature">Brunel Koukponou<svg viewBox="0 0 450 40"><path d="M18 28Q157 6 410 14Q450 16 423 22Q252 18 136 34" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div>
+   </div>
+  </div>
+ </div>
+</section>
+<div id="projets" role="region" aria-label="Réalisations">
+ <div class="strip">
+  <div class="wrap index">
+   <a href="#accueil" class="logo" aria-label="Retour à l’accueil"><svg><use href="#be"/></svg></a>
+   <button id="indexToggle" aria-expanded="false" aria-controls="choices"><span>Tous les projets</span><svg viewBox="0 0 24 24"><path d="M3 6H21M3 12H16M3 18H11" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+   <div id="choices" role="group" aria-label="Filtrer les chapitres">
+    <button data-filter="all" aria-pressed="true">Tous</button>
+    <button data-filter="pub" aria-pressed="false">Publicité &amp; UGC</button>
+    <button data-filter="motion-design" aria-pressed="false">Motion &amp; 3D</button>
+    <button data-filter="social" aria-pressed="false">Formats courts</button>
+    <button data-filter="applications" aria-pressed="false">Applications</button>
+    <button data-filter="documentaire" aria-pressed="false">Documentaire</button><button data-filter="ia" aria-pressed="false">Créations IA</button><button data-filter="archives" aria-pressed="false">Films &amp; événements</button>
+   </div>
+   <button id="stageToggle" aria-label="Mettre les animations en pause"><svg><use href="#pause"/></svg></button>
+   <a href="#contact" class="direct" aria-label="Me contacter"><svg><use href="#mail"/></svg><span>Contact</span></a>
+  </div>
+ </div>
+ <div id="notice" class="sr" role="status"></div>
+ <section id="pub" class="chapter scene4 green" aria-labelledby="pubTitle">
+  <div class="exposure" aria-hidden="true"></div>
+  <div class="wrap advert">
+   <div class="adText">
+    <h2 id="pubTitle" class="poster"><span>Publicité</span></h2>
+    <div class="credit" aria-live="polite">
+     <h3 id="adName">AJAM — Le goût de la fraîcheur</h3>
+     <p id="adDesc">Spot publicitaire : de la production maraîchère à la vente. Une mise en valeur du produit et de son univers de marque.</p>
+    </div>
+   </div>
+   <div class="adCut">
+    <div class="mount">
+     <button class="frame" data-watch="ajam" aria-label="Lire AJAM — Le goût de la fraîcheur">
+      <video muted loop playsinline preload="none" data-src="ajam" poster="assets/ajam.webp"></video>
+      <span class="start"><svg><use href="#play"/></svg>Voir le spot <small>00:49</small></span>
+     </button>
+    </div>
+   </div>
+   <div class="switcher" role="group" aria-label="Choisir une publicité">
+<button data-ad="ajam" aria-pressed="true"><img alt="" src="assets/ajam.webp" loading="lazy"><span>AJAM</span></button>
+<button data-ad="boisson" aria-pressed="false"><img alt="" src="assets/boisson.webp" loading="lazy"><span>Boisson</span></button>
+<button data-ad="zo" aria-pressed="false"><img alt="" src="assets/zo.webp" loading="lazy"><span>ZÔ</span></button>
+</div>
+  </div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Film événementiel</h3><span>1 film</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="agritalk" aria-label="Lire Agri-Talk"><img src="assets/agritalk.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:45</span></button><div class="film-credit"><span>Événement · communication</span><h4>Agri-Talk</h4><p>Un film de présentation autour de l’entrepreneuriat agricole, avec montage des interventions et habillage.</p></div></article></div></div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Publicités UGC &amp; produits</h3><span>9 films</span></div><div class="film-index-list"><article class="film-entry vertical"><button class="film-poster" data-watch="octepa" aria-label="Lire Octepa — Hook 01"><img src="assets/octepa.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:09</span></button><div class="film-credit"><span>UGC · e-commerce</span><h4>Octepa — Hook 01</h4><p>Publicité du masque de sommeil : mise en situation, accroche, produit et sous-titres.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="octepa2" aria-label="Lire Octepa — Hook 02"><img src="assets/octepa2.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:22</span></button><div class="film-credit"><span>UGC · variante</span><h4>Octepa — Hook 02</h4><p>Extrait de la deuxième accroche de campagne.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="octepa3" aria-label="Lire Octepa — Hook 03"><img src="assets/octepa3.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:22</span></button><div class="film-credit"><span>UGC · variante</span><h4>Octepa — Hook 03</h4><p>Extrait de la troisième accroche de campagne.</p></div></article><article class="film-entry square"><button class="film-poster" data-watch="couette" aria-label="Lire La Couette"><img src="assets/couette.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:30</span></button><div class="film-credit"><span>Publicité produit</span><h4>La Couette</h4><p>Montage publicitaire produit et mise en valeur de la literie.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="solar" aria-label="Lire Solar Energy"><img src="assets/solar.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:19</span></button><div class="film-credit"><span>Publicité · énergie</span><h4>Solar Energy</h4><p>Spot de marque en format vertical.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="nbd" aria-label="Lire NBD — Campagne 02"><img src="assets/nbd.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:45</span></button><div class="film-credit"><span>Publicité · Meta Ads</span><h4>NBD — Campagne 02</h4><p>Extrait de la deuxième publicité NBD.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="nbd3" aria-label="Lire NBD — Campagne 03"><img src="assets/nbd3.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:35</span></button><div class="film-credit"><span>Publicité · Meta Ads</span><h4>NBD — Campagne 03</h4><p>Extrait de la troisième publicité NBD.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="workshops" aria-label="Lire Workshops"><img src="assets/workshops.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:40</span></button><div class="film-credit"><span>Publicité éducative</span><h4>Workshops</h4><p>Campagne publicitaire pédagogique présentée dans le portfolio Behance.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="halabi" aria-label="Lire Maître Halabi"><img src="assets/halabi.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:30</span></button><div class="film-credit"><span>Publicité · expertise</span><h4>Maître Halabi</h4><p>Montage publicitaire d’un professionnel du droit.</p></div></article></div></div>
+ </section>
+ <section id="motion-design" class="chapter scene4" aria-labelledby="motionTitle">
+  <div class="wrap motionPage">
+   <div class="coil" aria-hidden="true"><svg viewBox="0 0 900 580" fill="none" stroke="currentColor" stroke-width="2.4" id="wire"></svg></div>
+   <h2 id="motionTitle" class="poster"><span>Motion</span> <span>Design</span></h2>
+   <div class="prints">
+    <div class="under" aria-hidden="true"></div>
+    <button class="frame" data-watch="faty" aria-label="Voir Pretty Zen Lady">
+     <video muted loop playsinline preload="none" poster="assets/faty.webp" data-src="faty"></video>
+     <span class="start"><svg><use href="#play"/></svg>Voir le film <small>00:28</small></span>
+    </button>
+   </div>
+   <div class="credit">
+    <h3>Pretty Zen Lady</h3>
+    <p>Une composition produit autour de la beauté : typographie raffinée, mise en scène des packagings et pétales animés.</p>
+    <button data-watch="boisson" class="inklink">Voir aussi le spot produit 3D</button>
+   </div>
+  </div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Animation de marque &amp; composition</h3><span>1 film</span></div><div class="film-index-list"><article class="film-entry square"><button class="film-poster" data-watch="beda" aria-label="Lire ONG BEDA"><img src="assets/beda.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:44</span></button><div class="film-credit"><span>Motion design · campagne solidaire</span><h4>ONG BEDA</h4><p>Composition graphique et animation typographique pour une campagne de collecte de dons.</p></div></article></div></div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Motion éducatif et composition</h3><span>2 films</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="learning" aria-label="Lire Learning &amp; IA"><img src="assets/learning.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:10</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Motion éducatif</span><h4>Learning &amp; IA</h4><p>Vidéo pédagogique en motion design.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="bh-reel" aria-label="Lire Showreel Behance"><img src="assets/bh-reel.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:21</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Sélection vidéo</span><h4>Showreel Behance</h4><p>Bande-démo historique du portfolio Behance.</p></div></article></div></div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>WeLoveEya — huit titres 3D &amp; breakdown</h3><span>9 films</span></div><div class="film-index-list"><article class="film-entry vertical"><button class="film-poster" data-watch="welove-break" aria-label="Lire WeLoveEya — Breakdown 3D"><img src="assets/welove-break.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:07</span></button><div class="film-credit"><span>3D · Avant / après</span><h4>WeLoveEya — Breakdown 3D</h4><p>Géométrie sans matériaux et rendu final côte à côte.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-akounan4" aria-label="Lire WeLoveEya — Akounan 4"><img src="assets/welove-akounan4.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Akounan 4</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-mintoumin" aria-label="Lire WeLoveEya — Mintoumin lè"><img src="assets/welove-mintoumin.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Mintoumin lè</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-drill3" aria-label="Lire WeLoveEya — Drill Akounan 3"><img src="assets/welove-drill3.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Drill Akounan 3</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-drill2" aria-label="Lire WeLoveEya — Drill Akounan 2"><img src="assets/welove-drill2.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Drill Akounan 2</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-carton" aria-label="Lire WeLoveEya — Carton rouge"><img src="assets/welove-carton.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Carton rouge</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-rafale" aria-label="Lire WeLoveEya — Rafale"><img src="assets/welove-rafale.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Rafale</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-bella" aria-label="Lire WeLoveEya — Bella"><img src="assets/welove-bella.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Bella</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="welove-job" aria-label="Lire WeLoveEya — Job"><img src="assets/welove-job.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>3D · Extrait de titre</span><h4>WeLoveEya — Job</h4><p>Animation typographique 3D pour l’événement WeLoveEya.</p></div></article></div></div>
+ </section>
+ <section id="social" class="chapter scene4" aria-labelledby="socialTitle">
+  <div class="wrap socialPage">
+   <h2 id="socialTitle" class="poster"><span>Réseaux</span> <span>sociaux</span></h2>
+   <div class="burst">
+    <div class="exhibit">
+     <img class="side s1" src="assets/trapstar-side2.webp" alt="" loading="lazy">
+     <img class="side s2" src="assets/trapstar-side1.webp" alt="" loading="lazy">
+     <button class="frame" data-watch="trapstar" aria-label="Voir Trapstar au format vertical">
+      <video muted loop playsinline preload="none" poster="assets/trapstar.webp" data-src="trapstar"></video>
+      <span class="start"><svg><use href="#play"/></svg>Voir le film</span>
+     </button>
+    </div>
+   </div>
+   <div class="credit">
+    <h3>Trapstar — Real Shop</h3>
+    <p>Montage produit en format 9:16 : coupe rythmée, détails de la veste, esthétique sombre et appel à l’achat.</p>
+    <button data-watch="trapstar" class="inklink">Lire le film en 9:16</button>
+   </div>
+  </div>
+ 
+ <div class="wrap film-index"><div class="film-index-header"><h3>Talking head, shorts &amp; expertise</h3><span>3 films</span></div><div class="film-index-list"><article class="film-entry vertical"><button class="film-poster" data-watch="architecture" aria-label="Lire Architecture"><img src="assets/architecture.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:14</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Talking head · short</span><h4>Architecture</h4><p>Montage d’une prise de parole dédiée à l’architecture.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="skincare" aria-label="Lire Skincare"><img src="assets/skincare.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:26</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Social · contenu éducatif</span><h4>Skincare</h4><p>Format social éducatif autour des soins de la peau.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="laeticia" aria-label="Lire Laeticia — Vidéo 9"><img src="assets/laeticia.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:45</span></button><div class="film-credit"><span>Face caméra · short</span><h4>Laeticia — Vidéo 9</h4><p>Vidéo pédagogique sur les options de naissance, montage et sous-titrage.</p></div></article></div></div>
+ </section>
+ <section id="applications" class="chapter scene4" aria-labelledby="appsTitle">
+  <div class="wrap appsPage">
+   <h2 id="appsTitle" class="poster"><span>Applications</span> <span>&amp; services</span></h2>
+   <div class="mock">
+    <div class="plans" aria-hidden="true"></div>
+    <button class="frame" data-watch="sodia" aria-label="Lire le spot Sodia">
+     <video muted loop playsinline preload="none" poster="assets/sodia.webp" data-src="sodia"></video>
+     <span class="start"><svg><use href="#play"/></svg>Voir le spot <small>00:31</small></span>
+    </button>
+   </div>
+   <div class="credit">
+    <h3>Sodia — Le transport instantané</h3>
+    <p>Montage de lancement d’un service de transport : plans d’illustration, transitions et identité orange, jusqu’à la présentation de l’interface.</p>
+    
+   </div>
+  </div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Démonstrations &amp; motion d’interface</h3><span>3 films</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="locapay" aria-label="Lire Locapay"><img src="assets/locapay.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:10</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>App · Motion design</span><h4>Locapay</h4><p>Présentation visuelle d’une application de location immobilière.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="xtop" aria-label="Lire XTOP"><img src="assets/xtop.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:59</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>App · Motion design</span><h4>XTOP</h4><p>Film de présentation de produit et mouvement d’interface.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="momotrans" aria-label="Lire MomoTrans — Présentation"><img src="assets/momotrans.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:49</span></button><div class="film-credit"><span>App · Motion design</span><h4>MomoTrans — Présentation</h4><p>Présentation animée des fonctionnalités et de l’interface de gestion mobile.</p></div></article></div></div>
+ </section>
+ <section id="documentaire" class="chapter scene4" aria-labelledby="docTitle">
+  <div class="wrap docHead">
+   <h2 class="poster" id="docTitle"><span>Documentaire</span></h2>
+  </div>
+  <div class="wrap doc-film-wrap"><button class="panorama authentic" data-watch="pendjari" aria-label="Lire le documentaire Pendjari">
+   <video muted loop playsinline preload="none" poster="assets/pendjari.webp" data-src="pendjari"></video>
+   <span class="marquee"><strong>PENDJARI</strong><span class="start"><svg><use href="#play"/></svg>Voir le film <small>01:50</small></span></span>
+  </button></div>
+  <div class="wrap docInfo"><div><h3>Pendjari — Documentaire</h3><a class="full-film" href="https://drive.google.com/file/d/1swNb2yijLD5DnjPvRTtpGTgaC1YM4Y-t/view" target="_blank" rel="noopener noreferrer">Voir la réalisation originale</a></div><p>Montage documentaire original du portfolio Behance, consacré à la Pendjari.</p></div>
+<div class="wrap film-index"><div class="film-index-header"><h3>Reportages &amp; documentaires</h3><span>2 films</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="bee" aria-label="Lire Le déclin des populations d’abeilles"><img src="assets/bee.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:35</span></button><div class="film-credit"><span>Reportage environnemental</span><h4>Le déclin des populations d’abeilles</h4><p>Enjeux de la sécurité alimentaire, images macro d’abeilles et terrain apicole.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="kcoa" aria-label="Lire SPG-Bénin — Projet KCOA"><img src="assets/kcoa.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:40</span></button><div class="film-credit"><span>Reportage institutionnel</span><h4>SPG-Bénin — Projet KCOA</h4><p>Sensibilisation des acteurs agroécologiques : interviews, couverture de l’atelier et contexte.</p></div></article></div></div>
+ <div class="wrap film-index"><div class="film-index-header"><h3>Autre documentaire intégral</h3><span>1 films</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="ccrb" aria-label="Lire CCRB — Documentaire 2024"><img src="assets/ccrb.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:55</span></button><div class="film-credit"><span>Documentaire · reportage</span><h4>CCRB — Documentaire 2024</h4><p>CCRB 2024 : agriculture, témoignages et images de terrain.</p></div></article></div></div>
+ </section>
+<section id="ia" class="chapter scene4 expansion ai-chapter" aria-labelledby="iaTitle"><div class="wrap expansion-head"><span class="chapter-kicker">Concepts &amp; films publicitaires</span><h2 id="iaTitle" class="poster"><span>Créations</span><span>IA<i>.</i></span></h2><p>Publicités de concepts, UGC et mode. Les créations assistées par IA sont identifiées clairement.</p></div><div class="wrap film-index"><div class="film-index-header"><h3>E-commerce &amp; créations IA</h3><span>6 films</span></div><div class="film-index-list"><article class="film-entry vertical"><button class="film-poster" data-watch="ony1" aria-label="Lire Onypets — Film 01"><img src="assets/ony1.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:28</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Création IA · UGC</span><h4>Onypets — Film 01</h4><p>Création publicitaire avec assistance IA.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="ony2" aria-label="Lire Onypets — Film 02"><img src="assets/ony2.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:27</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Création IA · UGC</span><h4>Onypets — Film 02</h4><p>Seconde version du film publicitaire.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="bhavox1" aria-label="Lire BHAVOX — Mode 01"><img src="assets/bhavox1.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:48</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Création IA · Mode</span><h4>BHAVOX — Mode 01</h4><p>Vidéo de mode et lingerie avec assistance IA.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="bhavox2" aria-label="Lire BHAVOX — Mode 02"><img src="assets/bhavox2.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:47</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Création IA · Mode</span><h4>BHAVOX — Mode 02</h4><p>Deuxième film de la série mode et produit.</p></div></article><article class="film-entry vertical"><button class="film-poster" data-watch="bhavox3" aria-label="Lire BHAVOX — Mode 03"><img src="assets/bhavox3.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:55</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Création IA · Mode</span><h4>BHAVOX — Mode 03</h4><p>Troisième film de la série mode et produit.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="zo" aria-label="Lire ZÔ"><img src="assets/zo.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:10</span></button><div class="film-credit"><span>Film produit</span><h4>ZÔ</h4><p>Création personnelle : un film produit en 3D pour une boisson fictive, avec assistance IA.</p></div></article></div></div></section>
+<section id="archives" class="chapter scene4 expansion archive-chapter" aria-labelledby="archiveTitle"><div class="wrap expansion-head"><span class="chapter-kicker">Montage long · événementiel · spectacle</span><h2 id="archiveTitle" class="poster"><span>Films &amp;</span><span>événements<i>.</i></span></h2><p>Une sélection étendue de films, bandes-annonces et créations animées.</p></div><div class="wrap film-index"><div class="film-index-header"><h3>Films &amp; archives Behance</h3><span>5 films</span></div><div class="film-index-list"><article class="film-entry horizontal"><button class="film-poster" data-watch="wimmov" aria-label="Lire Wimmov"><img src="assets/wimmov.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">FILM</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Montage long format</span><h4>Wimmov</h4><p>Vidéo longue originale du portfolio Behance.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="motion1" aria-label="Lire More Motion — Animation graphique"><img src="assets/motion1.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">00:15</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Motion design · archives</span><h4>More Motion — Animation graphique</h4><p>Extrait de motion design du portfolio historique.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="theatre" aria-label="Lire Bande-annonce théâtre"><img src="assets/theatre.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:10</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Événement · spectacle</span><h4>Bande-annonce théâtre</h4><p>Montage du spectacle de La Compagnie du Mardi.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="motion3" aria-label="Lire Communication — Motion design"><img src="assets/motion3.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">01:05</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Motion design · archives</span><h4>Communication — Motion design</h4><p>Film historique de communication graphique.</p></div></article><article class="film-entry horizontal"><button class="film-poster" data-watch="motion4" aria-label="Lire Film long — Archives"><img src="assets/motion4.webp" alt="" loading="lazy"><span class="film-play" aria-hidden="true"><svg><use href="#play"/></svg></span><span class="film-time">02:19</span> <span class="source-tag">LECTEUR ORIGINAL</span></button><div class="film-credit"><span>Montage · archives</span><h4>Film long — Archives</h4><p>Exemple de montage long format publié sur Behance.</p></div></article></div></div></section>
+ <div class="allAgain" hidden><button class="inklink">Retrouver tous les projets</button></div>
+</div>
+<section id="contact" class="scene4" aria-labelledby="contactTitle">
+ <div class="wrap">
+  <div class="folio"><span><svg aria-hidden="true"><use href="#slits"/></svg> Contact</span><a href="#accueil">Retour en haut</a></div>
+  <div class="outro">
+   <h2 class="poster" id="contactTitle"><span>Parlons</span> <span>montage.</span></h2>
+   <div class="address">
+    <p>Envoyez-moi votre idée, le format souhaité et la date de diffusion.</p>
+    <div class="email"><a href="mailto:bruelia6@gmail.com?subject=Projet%20vid%C3%A9o">bruelia6@gmail.com</a>
+    <button id="copy" aria-label="Copier l’adresse e-mail" title="Copier l’adresse e-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></svg></button>
+    <small role="status"></small></div>
+   </div>
+  </div>
+  <footer><a href="#accueil" class="logo" aria-label="Accueil"><svg><use href="#be"/></svg></a><span>© 2026 Brunel Éléakim Koukponou</span><a href="https://www.instagram.com/eleakim_brunel/" target="_blank" rel="noopener noreferrer">Instagram</a></footer>
+ </div>
+</section>
+</main>
+<dialog aria-labelledby="heading" id="viewer">
+ <div class="viewerHead"><h2 id="heading">Showreel</h2><button id="exit" aria-label="Fermer le lecteur"><svg><use href="#close"/></svg></button></div>
+ <div class="player-stage"><video id="film" playsinline controls muted preload="none"></video><iframe id="sourcePlayer" title="Lecteur original du projet" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe></div>
+ <div class="viewerFoot"><span>Extrait sans son</span><a id="sourceLink" target="_blank" rel="noopener noreferrer" hidden>Voir l’original</a><a id="discuss" href="#contact">Me contacter</a><button id="next"></button></div>
+</dialog>
+</body></html>
