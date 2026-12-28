@@ -444,3 +444,224 @@ body{font-family:ImpactBody,Inter,Arial,sans-serif}
 .back .legend small{color:#29221e}
 .band span{color:#ff651f}
 @media(max-width:720px){.front .id-text{padding-top:3.8cqw;padding-bottom:3.4cqw}.front .id-text strong{font-size:10.9cqw}#badgeBio{font-size:max(10px,4.15cqw)}}
+
+/* IMPACT ORANGE / PORTFOLIO COMPLET : papier blanc, encre noire, orange franc, bleu logiciel */
+:root{--impact-orange:#f34b11;--impact-deep:#22170f;--impact-paper:#f6f6f6;--impact-grey:#e7eaee;--impact-ink:#211a16;--sheet:#f7f7f7}
+body{background:var(--impact-paper);color:var(--impact-ink)}
+#accueil{background:linear-gradient(135deg,#fff 0%,#f7f7f7 52%,#dfe3e9 100%);color:var(--impact-ink)}
+#accueil .light{background:radial-gradient(ellipse at 77% 62%,#ff7c2529 0%,transparent 46%),radial-gradient(ellipse at 70% 28%,#fff 0%,#edf0f3 48%,transparent 76%),linear-gradient(120deg,#fafafa 0%,#f1f2f3 54%,#d9dce2 100%);mask-image:none}
+#accueil header{border-bottom:1px solid #24211e15}
+#accueil nav a{color:#584f49}
+#accueil nav a:hover,#accueil nav a[aria-current]{color:#211915}
+#accueil .contact{background:linear-gradient(100deg,#28160d,#f54c12);color:white;border:1px solid #f7976d;box-shadow:0 12px 20px #60280612}
+#accueil .contact:hover{background:#ff5b1a;color:#fff}
+#accueil .status{color:#474641}
+#accueil .status i{background:#26a761;box-shadow:0 0 0 4px #36aa641c}
+#accueil .intro p{color:#2c2520}
+#accueil .intro em{color:#f34b11}
+#accueil .full-name span:first-child{color:#201812}
+#accueil .full-name span:last-child{color:var(--impact-orange)}
+#accueil .full-name b{color:#211915}
+#accueil .primary{background:linear-gradient(94deg,#20120d 0%,#842506 48%,#ff4d0d 100%);color:#fff;border:1px solid #ffffffb5;box-shadow:0 8px 18px #48221024}
+#accueil .primary:hover{background:#ef4b12;color:#fff}
+#accueil .hero-cv{color:#211915;border-bottom-color:var(--impact-orange)}
+#accueil .hero-cv small{color:#584f49}
+#accueil #flip{color:#2d231e}
+#accueil #flip:hover,#accueil #flip:focus-visible{background:#e4e5e7}
+#accueil #motion{border-color:#2f272637;background:#f6f6f5;color:#3b2e25}
+#accueil #motion:hover{background:#e1dedc}
+#accueil .rail{border-color:#2a201a20}
+#accueil .shortcut{border-color:#231d1920}
+#accueil .shortcut small{color:#615a55}
+#accueil .shortcut img{border-color:#0002}
+#accueil .shortcut:hover{color:#f34b11}
+#accueil .pass{box-shadow:inset 0 0 0 2px #fff6,inset 2px 3px 4px #fff6,inset -1px -2px 2px #fff8,2px 3px 0 #57534d,3px 6px 4px #14060037,9px 20px 26px #0002,0 35px 68px #1c1e272b}
+/* Tuiles exactes dans la composition : petite Pr haut gauche, grande Ae haut droite. */
+.impact-corner{position:absolute;display:grid;place-items:center;aspect-ratio:1;color:white;z-index:1;pointer-events:none;
+  background:linear-gradient(135deg,#456bff,#2540bd 48%,#172674);border:1px solid #93a8ff90;
+  box-shadow:inset 1px 1px 1px #fff9,inset -1px -3px 0 #15236d,0 5px 0 #14246e,0 13px 22px #17265c44;
+  font-weight:700;line-height:1;letter-spacing:-.06em;text-shadow:0 2px 2px #17265c55;border-radius:16%;}
+.corner-pr{width:clamp(37px,3.6vw,59px);font-size:clamp(19px,1.95vw,31px);left:-3.65vw;top:7%;transform:rotate(13deg)}
+.corner-ae{width:clamp(75px,7.6vw,120px);font-size:clamp(37px,4vw,63px);right:-8vw;top:-4%;transform:rotate(-14deg)}
+.front .id-photo .impact-pr{width:10.8cqw;border-radius:2.5cqw;font-size:5.6cqw;left:4%;top:6%;transform:rotate(13deg)}
+.front .id-photo .impact-ae{width:19cqw;border-radius:4cqw;font-size:10.5cqw;right:-4.4cqw;top:-3.2cqw;transform:rotate(-13deg)}
+.front .id-photo .printing{top:auto;bottom:4.5%;left:4%;right:4%;z-index:2}
+.front .id-photo .printing svg{width:8cqw;height:5cqw}
+.front .id-photo .printing .bars{width:10cqw;height:3.4cqw}
+.front .id-photo img{width:94%;height:101%;left:3%;bottom:-8%;object-fit:contain;object-position:center bottom;filter:none}
+.front .id-photo .rings{top:15%;width:63%;left:18.5%}
+.front .id-photo:after{display:none}
+.front .id-text strong,.back .legend strong{transform:none}
+.front .id-text strong{letter-spacing:-.035em}
+/* Portrait d'origine fourni : aucune redécoupe, filtre ou trame sur le visage. */
+#apropos{background:linear-gradient(154deg,#fff 2%,#f7f7f7 67%,#e4e8ed 100%);color:var(--impact-ink)}
+#apropos:before{background:radial-gradient(ellipse at 78% 65%,#ffffff90,transparent 56%);opacity:.7}
+#apropos:after{opacity:.11}
+#apropos .portrait{margin:0;justify-self:center;width:min(100%,570px);aspect-ratio:1122/1402;align-self:end}
+#apropos .cutout{filter:none;inset:0}
+#apropos .cutout img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:none}
+#apropos .cutout i{display:none}
+#apropos .cropmarks{display:none}
+#apropos .sun{inset:14% 5% auto 5%;background:radial-gradient(circle,#ff8e34 0%,#ff6220 72%);opacity:1;mix-blend-mode:normal;transform:none}
+#apropos .signature{bottom:6%;left:9%;font-size:clamp(22px,4.5vw,56px);line-height:1;transform:rotate(-5deg);color:#fffdf5;text-shadow:0 2px 5px #0008}
+#apropos .signature svg{color:#ff641e}
+#apropos .words h2{color:var(--impact-ink)}
+#apropos .words h2 span:nth-child(2){color:var(--impact-orange)}
+#apropos .words .about-proof strong{color:#d9430f}
+#apropos .inklink{color:#d9430f}
+#apropos .folio{border-color:#28211935}
+#apropos .folio svg{color:#ed4a12}
+/* Sections : une seule famille graphique, couleurs du film préservées. */
+.strip{background:#251610;color:#fff;box-shadow:0 3px 14px #22140d1c}
+#choices button{color:#f6eee6}
+#choices button[aria-pressed=true],#choices button:hover{color:white}
+#choices button[aria-pressed=true]:after{background:var(--impact-orange)}
+.strip .direct{color:#ff905a}
+#pub,#pub.food,#pub.green,#pub.blue,#motion-design,#social,#applications,#documentaire,.ai-chapter,.archive-chapter{
+ color:var(--impact-ink);background:linear-gradient(135deg,#fff 0%,#f6f6f7 56%,#e2e6ea 100%);
+ border-top:1px solid #231c1820}
+#motion-design,#applications,.archive-chapter{
+ background:linear-gradient(150deg,#e6e9ee 0%,#f7f7f7 40%,#fff 85%)}
+#pub .exposure,#pub.green .exposure,#pub.blue .exposure{
+ background:radial-gradient(ellipse at 74% 39%,#ff7a251c,transparent 54%);opacity:.75;transform:none;}
+.adText h2,.docHead h2{color:var(--impact-orange)}
+.motionPage h2 span:first-child,.socialPage h2 span:first-child,.appsPage h2 span:first-child,.ai-chapter .poster span:first-child,.archive-chapter .poster span:first-child{color:var(--impact-ink)}
+.motionPage h2 span+span,.socialPage h2 span+span,.appsPage h2 span+span,.ai-chapter .poster span:last-child,.archive-chapter .poster span:last-child{color:var(--impact-orange)}
+.coil{color:#2946bd;opacity:.23}
+.prints .under{background:#f5f6f7;border-color:#cdcfd4}
+.prints:before{background:#2340bf;border-color:#1b326e}
+.mount{box-shadow:0 16px 42px #2316112c}
+.mount:after,.mount:before{color:#f34b11}
+.exhibit .side,.exhibit .frame{box-shadow:0 20px 38px #2d261b33,0 0 0 1px #0003}
+.switcher [aria-pressed=true]{border-color:var(--impact-orange);color:#c3360c}
+.switcher [aria-pressed=false]:hover{border-color:#f34b1160}
+.credit .inklink,.full-film{color:#c23b0e}
+.full-film:hover{color:#f34b11}
+.docInfo{border-color:#251a1630}
+#documentaire .docInfo p{color:#423b37}
+#documentaire .panorama .marquee strong{color:#fff}
+.chapter .film-index-header{border-color:#271e1a32;position:relative}
+.chapter .film-index-header h3{color:#211914}
+.chapter .film-index-header>span,.chapter-kicker{color:#bc3d13;opacity:1}
+.film-entry{background:#ffffffbd;padding:clamp(9px,1.05vw,15px);border:1px solid #26221d16;border-radius:10px;box-shadow:0 6px 20px #24201d0a}
+.film-poster{border-radius:5px}
+.film-credit{border-color:#231c1820}
+.film-credit>span{color:#b53c14;opacity:1}
+.film-credit h4{color:#231b16}
+.film-credit p{color:#484340;opacity:1}
+.frame .start,.panorama .start,.prints .frame .start,.mock .frame .start{background:linear-gradient(95deg,#2d160d,#ec4a12);color:#fff;border:1px solid #fff9;box-shadow:0 7px 18px #25160f35}
+.frame .start:hover,.frame:hover .start,.panorama:hover .start,.prints .frame:hover .start,.mock .frame:hover .start{background:#f34b11;color:white}
+.start small{border-left-color:#ffffff55}
+.film-play{background:linear-gradient(145deg,#21120c,#e8450e);border-color:#fff8}
+#contact{background:linear-gradient(140deg,#21130d 0%,#392014 70%,#792806 100%);color:#fff}
+#contact .outro h2 span+span{color:#ff6427}
+#contact footer{border-color:#ffffff24}
+#contact #copy{background:#fff1;color:#fff}
+#contact footer span{color:#e2d6cd}
+#viewer{color:#f8f7f3;background:#090909}
+@media(max-width:720px){
+ #accueil nav{background:#fffefdfc;color:#211914;border-color:#231a1621}
+ #accueil #burger i{background:#221914}
+ .corner-pr{width:30px;font-size:16px;left:-4vw;top:5px}
+ .corner-ae{width:65px;font-size:34px;right:-8vw;top:-12px}
+ #accueil .intro .status{padding-left:24px}
+ #accueil .shortcut{border-color:#251d1930}
+ #accueil .shortcut:after{border-left-color:#ea4b16}
+ #apropos .portrait{width:min(92%,440px);margin:0 auto 4vw;align-self:center;order:2}
+ #apropos .words h2{margin-bottom:6vw}
+ #apropos .signature{font-size:clamp(22px,8vw,36px)}
+ .film-entry{padding:7px;}
+ #choices{background:#251610}
+ .film-index-list{gap:20px 10px}
+}
+
+/* Cartouche inspiré des miniatures Impact Orange, et balayage spéculaire CC Light Sweep. */
+.front .impact-cta{
+ padding:1.2cqw 1.35cqw;gap:1.55cqw;min-height:8.5cqw;margin-top:1cqw;justify-content:flex-start;
+ border:1px solid #fff;border-radius:2.4cqw;background:#25150f;
+ box-shadow:0 .6cqw 1.25cqw #25130b23;white-space:nowrap;color:#fff7ed;
+}
+.front .impact-check{
+ flex:0 0 5.5cqw;width:5.5cqw;height:5.5cqw;background:#ff4b10;border-radius:50%;
+ border:1px solid #ffa06e;box-shadow:inset 0 1px 0 #ffffff72;display:grid;place-items:center;color:white;
+}
+.front .impact-check svg{width:3.8cqw;height:3.8cqw}
+.front .impact-claim{font:400 3.0cqw/1 ImpactBody,Arial,sans-serif;font-style:italic;letter-spacing:-.025em;color:#fff2e9;flex:1}
+.front .impact-action{font:700 3.4cqw/1 ImpactBody,Arial,sans-serif;color:#fff;
+ padding:1.55cqw 2.1cqw;border-radius:2cqw;background:linear-gradient(140deg,#ff671d,#ee3903);border:1px solid #ffad81;box-shadow:inset 0 1px 1px #ffffff39}
+.pass:after{
+ content:"";position:absolute;z-index:12;inset:-55% -100%;pointer-events:none;border-radius:inherit;
+ background:linear-gradient(112deg,transparent 35%,#fff0 41%,#fff4 45%,#ffffffe3 48%,#fff8 49%,#fff2 53%,transparent 61%);
+ opacity:0;transform:translateX(-65%);mix-blend-mode:screen;
+ animation:impactLightSweep 8s ease-in-out infinite 1.35s;
+}
+@keyframes impactLightSweep{
+ 0%,65%{opacity:0;transform:translateX(-68%)}
+ 69%{opacity:.1;transform:translateX(-46%)}
+ 74%{opacity:.58}
+ 82%{opacity:.2;transform:translateX(62%)}
+ 86%,100%{opacity:0;transform:translateX(68%)}
+}
+.quiet .pass:after{animation:none;opacity:0}
+@media(prefers-reduced-motion:reduce){.pass:after{animation:none;opacity:0}}
+@media(max-width:720px){
+ .front .impact-claim{font-size:2.9cqw}
+ .front .impact-action{font-size:3.25cqw;padding-inline:1.65cqw}
+}
+.front .impact-cta>.impact-action{font:700 3.6cqw/1 ImpactBody,Arial,sans-serif;letter-spacing:-.018em;flex:0 0 auto;padding:1.6cqw 2.2cqw}
+.front .impact-cta>.impact-claim{min-width:0;font-size:3.15cqw;letter-spacing:-.025em}
+@media(max-width:720px){.front .impact-cta>.impact-action{font-size:3.5cqw;padding-inline:1.8cqw}.front .impact-cta>.impact-claim{font-size:3cqw}}
+.welove-selection .film-index-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.2vw,34px)}
+.welove-selection .film-poster{background:#181818;aspect-ratio:16/9}
+.welove-selection .film-poster img{object-fit:contain}
+@media(max-width:460px){.welove-selection .film-index-list{grid-template-columns:1fr}}
+
+/* Éléments originaux du PSD 02_Meta_Ads_Methode : Fond + Texture + Icones 3D + Signature. */
+#accueil .light,#apropos{
+ background:url(assets/impact-fond.webp) center/cover no-repeat;
+}
+#accueil .light{opacity:1}
+#apropos:before,#apropos:after{display:none}
+#pub,#pub.food,#pub.green,#pub.blue,#motion-design,#social,#applications,#documentaire,.ai-chapter,.archive-chapter{
+ background:url(assets/impact-fond.webp) center/cover no-repeat;
+}
+.front .print{
+ background:url(assets/impact-fond.webp) center/100% 100% no-repeat;
+}
+.front .id-photo,.front .id-text{background:transparent}
+.front .id-photo .rings{display:none}
+.front .id-photo .impact-pr,.front .id-photo .impact-ae,.impact-corner{
+ color:transparent!important;text-shadow:none;box-shadow:none;border:0;border-radius:0;
+ font-size:0!important;display:block;transform:none;
+ background-repeat:no-repeat;background-position:center;background-size:contain;
+}
+.front .id-photo .impact-pr{
+ width:17cqw;height:15.74cqw;left:0;top:0;background-image:url(assets/impact-pr-original.png);
+}
+.front .id-photo .impact-ae{
+ width:26cqw;height:23.4cqw;right:0;top:0;background-image:url(assets/impact-ae-original.png);
+}
+.corner-pr{width:clamp(55px,8vw,110px);height:auto;aspect-ratio:135/125;left:-5.6vw;top:2.8%;background-image:url(assets/impact-pr-original.png)}
+.corner-ae{width:clamp(92px,12.8vw,195px);height:auto;aspect-ratio:150/135;right:-6.1vw;top:-3.5%;background-image:url(assets/impact-ae-original.png)}
+.front .id-text:after{content:"";position:absolute;z-index:0;left:0;bottom:0;width:12cqw;aspect-ratio:125/105;background:url(assets/impact-blue-corner.png) center/contain no-repeat;opacity:.9;pointer-events:none}
+.front .id-text>*{position:relative;z-index:1}
+.front .impact-cta{
+ position:relative;display:block;padding:0;border:0;aspect-ratio:576/73;min-height:0;height:auto;width:100%;
+ border-radius:0;box-shadow:none;background:none;margin-top:.5cqw;
+}
+.impact-original-signature{
+ position:absolute;inset:0;background:url(assets/impact-cta-original.png) center/100% 100% no-repeat;pointer-events:none;
+}
+.front .impact-cta>.impact-action{
+ position:absolute;left:58.85%;top:21%;width:38%;height:56.5%;
+ display:grid;place-items:center;padding:0;margin:0;border:0;border-radius:1.9cqw;
+ background:#ff4c12;color:#fff;font:400 3.75cqw/1 ImpactBody,Arial,sans-serif;font-style:italic;
+ box-shadow:none;letter-spacing:0;
+}
+.front .id-photo img{height:96%;bottom:-6%;width:94%;left:3%}
+@media(max-width:720px){
+ .corner-pr{width:44px;left:-4.9vw;top:0;aspect-ratio:135/125}
+ .corner-ae{width:80px;right:-5.7vw;top:-8px;aspect-ratio:150/135}
+ .front .impact-cta>.impact-action{font-size:3.6cqw}
+}
+#accueil .light{animation:none;transform:none}
