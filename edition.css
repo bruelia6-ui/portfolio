@@ -399,3 +399,48 @@ body{font-family:ImpactBody,Inter,Arial,sans-serif}
 @media(min-width:1220px){.film-index-list:has(>article:only-child){grid-template-columns:minmax(0,620px)}}
 @media(max-width:1220px){#indexToggle{display:flex;flex:1;justify-content:flex-start;gap:14px;margin-left:2vw}#choices{display:none;position:absolute;inset:100% 0 auto;background:#100f0efa;padding:8px var(--gutter) 20px;max-height:calc(100svh - var(--fold));overflow-y:auto}#choices.on{display:grid;grid-template-columns:repeat(2,1fr);gap:5px 24px}#choices button{font-size:.95rem;border-bottom:1px solid #ffffff20;padding:.65em 0}}
 @media(max-width:740px){.full-name{font-size:clamp(2.7rem,10.9vw,5.1rem);line-height:.96}.full-name span:first-child{font-size:.70em}.words h2,.poster,.docHead h2,.motionPage h2,.appsPage h2,.socialPage h2,.outro h2{font-size:clamp(2.5rem,10.7vw,6rem);line-height:.95}.film-index-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.film-entry.horizontal{grid-column:1/-1}.expansion{padding-top:60px}.hero-cv{font-size:.9rem}.hero-cv small{font-size:.64rem}.marquee strong{font-size:clamp(1.7rem,9vw,3.8rem)!important}.socialPage .credit{padding-top:20px}#choices.on{grid-template-columns:1fr}.source-tag{font-size:.57rem}}
+
+/* IMPACT ORANGE / BADGE — identité ComeUp, portrait et tuiles logiciel 3D */
+.front .print{background:#f1f0ef;border:1px solid #fff8}
+.front .id-photo{height:57%;flex:0 0 57%;background:
+  radial-gradient(ellipse at 49% 53%,#fff 0%,#f5f5f4 44%,#d8dce1 100%);
+  border-bottom:1px solid #d3d0cb;overflow:hidden}
+.front .rings{width:64%;left:18%;top:18%;border:1px solid #ff542953;box-shadow:0 0 0 2.6cqw #ff6a1820,0 0 0 calc(2.6cqw + 1px) #ff623968,0 0 0 5cqw #ff6a1810,0 0 0 calc(5cqw + 1px) #ff623943;background:radial-gradient(circle,#ff6b2725,#ff6b2700 76%)}
+.front .id-photo:after{content:"";position:absolute;z-index:1;inset:auto 0 0;height:5%;background:linear-gradient(transparent,#f3f2f0)}
+.front .id-photo img{z-index:1;left:5%;width:90%;height:108%;bottom:-13%;filter:saturate(.86) contrast(1.035) drop-shadow(0 1.3cqw 1.4cqw #25232138)}
+.front .id-photo .printing{z-index:2;top:5.5%;left:6%;right:6%;align-items:center}
+.front .id-photo .printing svg{width:11cqw;height:6cqw;color:#1e1814}
+.front .id-photo .bars{width:13cqw;height:4cqw;opacity:.67}
+.impact-app{position:absolute;display:grid;place-items:center;z-index:3;
+  width:15cqw;aspect-ratio:1;border-radius:3cqw;color:#fff;
+  font:700 7.7cqw/1 ImpactBody,Arial,sans-serif;letter-spacing:-.07em;
+  background:linear-gradient(135deg,#4164f4 0%,#213bb9 46%,#192979 100%);
+  box-shadow:inset 0 1px 1px #fff9,inset -1px -2px 0 #111c61,0 .9cqw 0 #122262,0 2.8cqw 3.8cqw #0d14436b;
+  text-shadow:0 .45cqw .4cqw #14215e;
+  border:1px solid #89a7ff66}
+.impact-pr{left:5%;top:26%;transform:rotate(13deg) scale(.93)}
+.impact-ae{right:5%;top:48%;transform:rotate(-13deg) scale(1.04)}
+.front .id-text{flex:1;min-height:0;background:linear-gradient(145deg,#fff,#e9ebed);color:#251b15;
+  padding:4.1cqw 6% 3.6cqw;gap:1.65cqw;justify-content:center;position:relative}
+.front .id-text:before{content:"";position:absolute;inset:0 0 auto;height:1.1cqw;background:linear-gradient(90deg,#230f0c,#ff4a12 96%)}
+.impact-role{font:700 3.45cqw/1.1 ImpactBody,Arial,sans-serif;letter-spacing:.01em;color:#b83b11}
+.front .id-text strong{font:400 11.15cqw/.91 BE,ImpactBody,sans-serif;letter-spacing:-.037em;transform:skewY(-3deg);display:block;white-space:nowrap}
+.front .id-text strong span:first-child{font-size:.60em;line-height:1.05;margin-bottom:.18em;color:#241914}
+.front .id-text strong span:last-child{color:#f6450c;text-shadow:0 .3cqw .65cqw #6638081d}
+.front .id-text strong i{font-style:normal;color:#f6450c}
+#badgeBio{font:400 max(10px,4.33cqw)/1.28 ImpactBody,Arial,sans-serif;letter-spacing:-.024em;color:#37322e;max-width:100%;text-wrap:pretty}
+.impact-cta{margin-top:.75cqw;display:flex;align-items:center;justify-content:space-between;gap:1.2cqw;min-height:8cqw;
+  font:700 3.75cqw/1 ImpactBody,Arial,sans-serif;color:#fff;white-space:nowrap;
+  padding:1.5cqw 2.3cqw;border:1px solid #ffffffb9;border-radius:2.1cqw;
+  background:linear-gradient(95deg,#21110b 0%,#7a2106 40%,#ff4b0b 100%);
+  box-shadow:0 .6cqw 1.8cqw #23171122;}
+.impact-check{display:grid;place-items:center;flex:0 0 5.4cqw;aspect-ratio:1;border-radius:50%;color:#f64c13;background:#fff;font:700 3.75cqw/1 ImpactBody,Arial,sans-serif}
+.impact-cta>span:last-child{font-size:4.5cqw}
+.front .shine{opacity:.16}
+.back .print{background:linear-gradient(155deg,#fff,#eef0f1 51%,#dadde1)}
+.back .artwork{background:radial-gradient(ellipse at 50% 45%,#fc661d,#a82a02 78%);border-radius:0 0 2.8cqw 2.8cqw}
+.back .legend{color:#211912}
+.back .legend strong{color:#f3440e;transform:skewY(-3deg) scaleY(1.04);font-family:BE,ImpactBody,sans-serif}
+.back .legend small{color:#29221e}
+.band span{color:#ff651f}
+@media(max-width:720px){.front .id-text{padding-top:3.8cqw;padding-bottom:3.4cqw}.front .id-text strong{font-size:10.9cqw}#badgeBio{font-size:max(10px,4.15cqw)}}
