@@ -665,3 +665,10 @@ body{background:var(--impact-paper);color:var(--impact-ink)}
  .front .impact-cta>.impact-action{font-size:3.6cqw}
 }
 #accueil .light{animation:none;transform:none}
+
+/* Vidéos originales : mini-boucles sans son, format WebP animé. */
+.film-poster .motion-thumb{display:block;width:100%;height:100%}
+.film-poster .motion-thumb img{width:100%;height:100%;object-fit:contain}
+.film-entry.vertical .film-poster:has(.motion-thumb){aspect-ratio:9/16}
+.front .id-text strong{font-family:ImpactBody,Inter,Arial,sans-serif;font-weight:700;text-transform:none;font-size:8.7cqw;line-height:1.02;letter-spacing:-.045em}
+.front .id-text strong span:first-child{font-size:.69em;margin-bottom:.22em;font-weight:600;letter-spacing:-.035em}
