@@ -672,3 +672,74 @@ body{background:var(--impact-paper);color:var(--impact-ink)}
 .film-entry.vertical .film-poster:has(.motion-thumb){aspect-ratio:9/16}
 .front .id-text strong{font-family:ImpactBody,Inter,Arial,sans-serif;font-weight:700;text-transform:none;font-size:8.7cqw;line-height:1.02;letter-spacing:-.045em}
 .front .id-text strong span:first-child{font-size:.69em;margin-bottom:.22em;font-weight:600;letter-spacing:-.035em}
+
+/* Derrière la coupe : générique éditorial, déclenché au moment où chaque élément entre à l'écran. */
+#apropos .portrait{isolation:isolate}
+#apropos .sun{overflow:hidden;z-index:0;box-shadow:0 14px 50px #fc5b2027}
+#apropos .about-sun-light{position:absolute;display:block;inset:-50%;transform:translateX(-90%) rotate(-25deg);background:linear-gradient(90deg,transparent 36%,#fff0 43%,#fff9 50%,#fff2 56%,transparent 63%);mix-blend-mode:screen;opacity:0;pointer-events:none}
+#apropos .about-orbit{position:absolute;inset:9% 0 auto;width:100%;height:auto;aspect-ratio:1;z-index:1;pointer-events:none;overflow:visible;color:#f45c25;fill:none}
+#apropos .orbit-outline{stroke:currentColor;stroke-width:.8;opacity:.48}
+#apropos .orbit-dashed{stroke:currentColor;stroke-width:.9;stroke-dasharray:1 6;opacity:.46}
+#apropos .orbit-segment{stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:110 1072}
+#apropos .orbit-dot{fill:#f65b24}
+#apropos .orbit-ticks{stroke:#654d41;stroke-width:.85;opacity:.58}
+#apropos .orbit-tracer{transform-box:fill-box;transform-origin:center;opacity:.8}
+#apropos .cutout{z-index:2}
+#apropos .signature{z-index:3}
+#apropos .signature-name{display:block}
+#apropos .words h2 span{display:block}
+#apropos .words h2 span+span{margin-left:0}
+#apropos .portrait .cutout img{will-change:auto}
+@keyframes aboutTypeReveal{
+ 0%{clip-path:inset(-18% 100% -18% -5%);transform:translate3d(-18px,13px,0);opacity:.25}
+ 65%{clip-path:inset(-18% -4% -18% -5%);opacity:1}
+ 100%{clip-path:inset(-20% -12% -20% -5%);transform:none;opacity:1}
+}
+@keyframes aboutDisk{from{opacity:0;transform:scale(.50) rotate(-18deg)}to{opacity:1;transform:none}}
+@keyframes aboutPortrait{from{opacity:0;clip-path:inset(100% -4% 0 -4%);transform:translate3d(0,38px,0) scale(.96)}to{opacity:1;clip-path:inset(-4% -4% -2% -4%);transform:none}}
+@keyframes aboutOrbitReveal{from{opacity:0;transform:scale(.76) rotate(-20deg)}to{opacity:1;transform:none}}
+@keyframes aboutOrbitSpin{to{transform:rotate(360deg)}}
+@keyframes aboutSunSweep{0%,65%{opacity:0;transform:translateX(-90%) rotate(-25deg)}70%{opacity:.56}84%{opacity:.75;transform:translateX(92%) rotate(-25deg)}86%,100%{opacity:0;transform:translateX(92%) rotate(-25deg)}}
+@keyframes aboutSignature{from{clip-path:inset(-20% 100% -20% 0);opacity:0;transform:translateX(-10px)}to{clip-path:inset(-25% -8% -25% -5%);opacity:1;transform:none}}
+@keyframes aboutDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes aboutCopy{from{opacity:0;transform:translate3d(0,15px,0)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.quiet) #apropos.about-motion-ready .poster span{animation:none}
+ html:not(.quiet) #apropos.about-motion-ready .poster.about-cue span{animation:aboutTypeReveal .82s cubic-bezier(.16,1,.3,1) both}
+ html:not(.quiet) #apropos.about-motion-ready .poster.about-cue span+span{animation-delay:.15s}
+ html:not(.quiet) #apropos.about-motion-ready .portrait.inshot .cutout,
+ html:not(.quiet) #apropos.about-motion-ready .portrait.inshot .signature{animation:none}
+ html:not(.quiet) #apropos .portrait.about-cue .sun{animation:aboutDisk .85s cubic-bezier(.16,1,.3,1) both}
+ html:not(.quiet) #apropos .portrait.about-cue .about-orbit{animation:aboutOrbitReveal .9s .08s cubic-bezier(.16,1,.3,1) both}
+ html:not(.quiet) #apropos .portrait.about-cue .cutout{animation:aboutPortrait 1.1s .13s cubic-bezier(.16,1,.3,1) both}
+ html:not(.quiet) #apropos .portrait.about-cue .signature-name{animation:aboutSignature .8s .7s cubic-bezier(.16,1,.3,1) both}
+ html:not(.quiet) #apropos .portrait.about-cue .signature svg path{stroke-dasharray:1;animation:aboutDraw .7s 1.03s ease-out both}
+ html:not(.quiet) #apropos .portrait.about-active .orbit-tracer{animation:aboutOrbitSpin 20s linear infinite}
+ html:not(.quiet) #apropos .portrait.about-active .about-sun-light{animation:aboutSunSweep 8s 1s linear infinite}
+ html:not(.quiet) #apropos .words p.about-cue,html:not(.quiet) #apropos .words .inklink.about-cue{animation:aboutCopy .66s cubic-bezier(.16,1,.3,1) both}
+}
+@media(prefers-reduced-motion:reduce){#apropos .about-sun-light{display:none}}
+/* Le film social reste au premier plan même avec le rendu 3D de Safari iOS. */
+#social .exhibit{isolation:isolate;transform-style:flat}
+#social .exhibit .side{z-index:1;pointer-events:none;object-fit:cover}
+#social .exhibit .frame{position:relative;z-index:5;transform:translateZ(0)}
+#social .exhibit .start{z-index:3;max-width:calc(100% - 12px);padding-inline:clamp(10px,2vw,20px)}
+@media(max-width:720px){
+ #apropos .about-orbit{inset:9% 0 auto}
+ #social .burst{width:100%;padding-inline:1%;perspective:none;margin:9vw 0 7vw}
+ #social .exhibit{width:min(52%,250px);perspective:none}
+ #social .exhibit .side{transform-origin:50% 65%;filter:brightness(.75)}
+ #social .exhibit .s1{transform:translateX(-35%) translateY(3%) rotate(-11deg) scale(.84)}
+ #social .exhibit .s2{transform:translateX(35%) translateY(3%) rotate(11deg) scale(.84)}
+ #social .exhibit .frame,#social .exhibit .frame:hover{transform:none}
+ #social .exhibit .start{font-size:clamp(.72rem,3.2vw,.95rem);min-height:38px;padding:8px 10px;left:50%;bottom:11px;transform:translateX(-50%);white-space:nowrap}
+ #social .exhibit .start svg{flex-shrink:0}
+ #social .exhibit.inshot .side{animation:aboutSocialFan .85s cubic-bezier(.16,1,.3,1) backwards}
+}
+@keyframes aboutSocialFan{from{opacity:0;transform:translateX(0) scale(.84) rotate(0)}to{opacity:1}}
+#apropos .about-metric{display:flex;align-items:center;gap:clamp(12px,1.4vw,22px);margin:1.2em 0 .1em;color:var(--impact-ink);max-width:35ch}
+#apropos .about-metric>strong{font:700 clamp(2.8rem,5vw,4.7rem)/.9 ImpactBody,Inter,sans-serif;letter-spacing:-.07em;white-space:nowrap}
+#apropos .about-metric>strong span{color:var(--impact-orange)}
+#apropos .about-metric>span{font:600 clamp(.92rem,1.15vw,1.15rem)/1.25 ImpactBody,Inter,sans-serif;max-width:15ch}
+@media(max-width:720px){#apropos .about-metric{order:3;max-width:100%;margin-top:1.4rem}}
+@media(prefers-reduced-motion:no-preference){html:not(.quiet) #apropos .about-metric.about-cue{animation:aboutCopy .7s cubic-bezier(.16,1,.3,1) both}}

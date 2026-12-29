@@ -332,6 +332,22 @@ $('#copy').onclick=async()=>{
  catch{let r=document.createRange();r.selectNodeContents($('.email a'));getSelection().removeAllRanges();getSelection().addRange(r);el.textContent='Adresse sélectionnée'}
  setTimeout(()=>el.textContent='',2400)
 }
+
+function startAboutMotion(){
+ const section=$('#apropos'); if(!section||!('IntersectionObserver' in window))return;
+ const targets=[section.querySelector('#aboutTitle'),section.querySelector('.portrait'),...section.querySelectorAll('.words p,.words .inklink,.about-metric')].filter(Boolean);
+ const reveal=new IntersectionObserver(entries=>{
+  for(const e of entries)if(e.isIntersecting){e.target.classList.add('about-cue');reveal.unobserve(e.target)}
+ },{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+ // The dedicated cue starts when each element enters the screen, including on mobile.
+ section.classList.add('about-motion-ready');
+ for(const el of targets)reveal.observe(el);
+ const portrait=section.querySelector('.portrait');
+ const active=new IntersectionObserver(entries=>{for(const e of entries)e.target.classList.toggle('about-active',e.isIntersecting)},{threshold:.12});
+ if(portrait)active.observe(portrait);
+}
+
 transport()
 startTracking()
+startAboutMotion()
 hashChanged()
